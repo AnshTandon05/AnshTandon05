@@ -1,7 +1,7 @@
 # Ansh Tandon
 
 B2B Full Stack Marketer.
-I run B2B marketing end to end and build the systems behind it with Claude Code: MCP servers, agent pipelines, Claude skills and Google Ads tooling.
+I run B2B marketing and build the systems behind it with Claude Code: MCP servers, agent pipelines, Claude skills and Google Ads tooling.
 
 [GitHub](https://github.com/AnshTandon05) · [Portfolio](https://portfolio-ansh-tandon.pages.dev) · [LinkedIn](https://www.linkedin.com/in/ansh-tandon-2b4890191) · [Nirad Bharat Threat Feed](https://threatfeed.niradnetworks.com)
 
